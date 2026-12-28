@@ -7,3 +7,5 @@ tests/.tmp-data/
 .DS_Store
 .env
 .env.*
+
+tools/
