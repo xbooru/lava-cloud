@@ -1,0 +1,9 @@
+node_modules/
+server/dist/
+server/public/
+data/
+tests/.tmp-data/
+*.log
+.DS_Store
+.env
+.env.*
